@@ -2,7 +2,7 @@
 - [Main Settings](#main-settings)
 - [Editing Scenes](#editing-scenes)
 - [Editing Sources](#editing-sources)
-- [Editing Custom Scenes/Sources](#editing-custom-scenes/sources)
+- [Editing Custom Scenes/Sources](#editing-custom-scenessources)
 
 ## Main Settings
 The dashboard includes a config file to avoid the need to enter the editor to change things. This config is located in ```C:\Users\<username>\.node-red\RestreamDash```. There are a bunch of things that you can change regarding settings, scenes, and sources. Note that this is a JSON file, so the syntax must be correct to load the file into the dashboard. You can use a web app such as [JSONLint](https://jsonlint.com/) to check that the file is valid.
