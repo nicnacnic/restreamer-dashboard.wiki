@@ -88,6 +88,7 @@ In the config folder, open ```RestreamerDashConfig.json``` with a text editor. N
 	"MonitoringTwitchChannel":"nicnacnic",
 	"OBSPreview":"https://obs.ninja",
 	"OBSProgram":"https://obs.ninja",
+        "AutoRecord":true,
 	"Transition":"Stinger",
 	"Cut":"Cut",
         ...
