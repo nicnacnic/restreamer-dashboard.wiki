@@ -19,6 +19,10 @@ Welcome to the Restreamer-Dashboard wiki!
 - [More Configurations](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Installation#more-configurations)
 
 ## [Configuration](Configuration)
+- [Main Settings](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration#main-settings)
+- [Editing Scenes](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration#editing-scenes)
+- [Editing Sources](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration#editing-sources)
+- [Edition Custom Scenes/Sources](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration#editing-custom-scenessources)
 
 ## [Using The Dashboard](Using-The-Dashboard)
 
