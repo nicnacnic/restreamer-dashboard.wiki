@@ -1,9 +1,9 @@
-- [Prerequisites](Prerequisites)
-- [Installing Node-Red](Installing Node-Red)
-- [Configuring Node-Red](Configuring Node-Red)
-- [Configuring The Dashboard](Configuring The Dashboard)
-- [Editing The Config File](Editing The Config File)
-- [More Configurations](More Configurations)
+- [Prerequisites](##Prerequisites)
+- [Installing Node-Red](##Installing Node-Red)
+- [Configuring Node-Red](##Configuring Node-Red)
+- [Configuring The Dashboard](##Configuring The Dashboard)
+- [Editing The Config File](##Editing The Config File)
+- [More Configurations](##More Configurations)
 
 ## Prerequisites
 Administrator privileges will be needed to install. Some of these programs use the command line, you should be comfortable using Command Prompt or similar.
