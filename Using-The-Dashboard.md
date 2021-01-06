@@ -51,9 +51,14 @@ All tabs (except the Home tab) provide live feeds of the OBS preview/program for
 This is the landing page whenever a restreamer connects to the dashboard. Other than some text and links to the [User Guide](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/User-Guide), there is nothing special about this tab.
 
 ### Scenes
-This is where all the magic happens. 
+This is where all the magic happens. On this tab, restreamers can manage the active scenes, transition to another scene, and prep the next run. There are live feeds of the preview and program scenes to make sure everything looks good. 
+
+Scenes can be selected by pressing the appropriate button in the Scenes panel, and they can be transitioned to the program by pressing the transition button. There are a couple stats that are available, such as streaming and recording status, and auto record status. The Emergency Transition button can be used in case of a problem where you need to quickly switch back to an intermission.
+
+Timer and run control is also available with NodeCG integration, making it easy for restreamers to set up the next run. Twitch control is also available in case the restreamer needs to change the stream name or Twitch game.
 
 ### Audio
+
 
 ### Monitoring
 
