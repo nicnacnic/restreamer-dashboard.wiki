@@ -58,7 +58,7 @@ node-red
 ```
 Now, you should be able to navigate to ```http://localhost:1880``` to access the editor. Go to the menu in the top-right, click on Import, then on Library, and load the RestreamDashFlow.txt file. After a couple seconds, a bunch of nodes should appear, signaling that everything is working correctly.
 
-Due to a limitation with Node-Red, you're going to have to set the websocket URL manually to get everything to work. To do this, find the Websocket Setup box in the top-left of the flow. Triple click on the ```Websocket Out``` node to open it's properties, and in that properties window, click the pen icon. In the URL field, enter your websocket URL, usually ```localhost``` if you're running locally or a public IP address if connecting to another computer.
+Due to a limitation with Node-Red, you're going to have to set the websocket URL manually to get everything to work. To do this, find the Websocket Setup box in the top-left of the flow. Triple click on the ```Websocket Out``` node to open it's properties, and in that properties window, click the pen icon. In the URL field, enter your websocket URL, usually ```localhost``` if you're running locally or a public IP address if connecting to another computer. If running OBS on another computer, make sure port 4444 is open in your router to allow the connection!
 
 Running OBS-Websocket locally:
 ```text
@@ -67,6 +67,7 @@ ws://localhost:4444
 Running OBS-Websocket on another computer:
 ```text
 ws://<public_ip>:4444
+Make sure to forward port 4444 in your router settings!
 ```
 Once your done with that, you can just click Update then Done in the top-right to save your changes. Repeat the same steps to change the URL in the ```Websocket In``` node, it should be the same as the first one. Finally, you need to enable the custom dashboard theme. To do this, click on the down arrow in the top-right, then click on Dashboard. Next, go to the Theme tab, and in the Style dropdown, select Custom. Then, select the book on the right, click on Open Library, then load the ```NodeCG-Theme-txt``` file.
 
