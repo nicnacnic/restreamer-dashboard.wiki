@@ -109,6 +109,8 @@ The first thing you’re going to be asked to do is to end the current run. You 
 
 If the Intermission scene isn't already showing in the preview window, select it in the scenes panel. Once the runners and host are done talking, hit the Transition button located between the Preview and Program windows. This should move the Intermission scene to the Program panel, with a short transition in between. If Auto Record is on, the recording should stop at this point.
 
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial3.png)
+
 ### Setting Up A Run
 
 ### During A Run
