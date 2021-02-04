@@ -44,11 +44,13 @@ At the top of the file, paste the following text before ```module.exports = {```
 ```text
 var fs=require('fs');
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/installation/settings1.PNG)
 Next, find ```functionGlobalContext: {``` in the file. In that section, copy and paste the following code.
 ```text
 fs:require('fs'),
 cryptojs:require('crypto-js')
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/installation/settings2.PNG)
 Make sure to save the file, and your Node-Red should be all set up!
 
 ## Configuring The Dashboard
@@ -71,6 +73,7 @@ Running OBS-Websocket on another computer:
 ws://<public_ip>:4444
 Make sure to forward port 4444 in your router settings!
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/installation/websocket.png)
 Once your done with that, you can just click Update then Done in the top-right to save your changes. Repeat the same steps to change the URL in the ```Websocket In``` node, it should be the same as the first one. Finally, you need to enable the custom dashboard theme. To do this, click on the down arrow in the top-right, then click on Dashboard. Next, go to the Theme tab, and in the Style dropdown, select Custom. Then, select the book on the right, click on Open Library, then load the ```NodeCG-Theme-txt``` file.
 
 And there we go, the dashboard is properly configured! If you have Use Authentication disabled in OBS-Websocket, you should be able to click on Deploy on the top-right, and navigate to ```http://localhost:1880/ui``` to see the dashboard! You might be able to click on a few things and see changes in OBS, but there are going to be things that aren't working. We'll set those up next!
