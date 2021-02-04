@@ -79,6 +79,8 @@ Before you proceed, it is _highly recommended_ that you save your changes to avo
 The dashboard includes a config file to avoid the need to enter the editor to change things. This config is located in ```C:\Users\<username>\.node-red\RestreamDash```. There are a bunch of things that you can change regarding settings, scenes, and sources, but we're going to focus on the most important settings here. A full explanation of each setting can be found on the [Configuration](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration) page.
 
 In the config folder, open ```RestreamerDashConfig.json``` with a text editor. Note that this is a JSON file, so the syntax must be correct to load the file into the dashboard. You can use a web app such as [JSONLint](https://jsonlint.com/) to check that the file is valid. There are a couple settings that interest us here.
+- ```UseRTMP```: This dictates whether the dashboard uses Twitch or RTMP for the runner stream input. Default: false
+- ```RTMPServerURL```: This is the RTMP server URL, if using RTMP. Leave blank if you're not using RTMP. Default: rtmp://rtmp.test.com/live
 - ```WebsocketPassword```: This is the password that is used to authenticate with OBS-Websocket. You must have the plugin properly configured for it to work correctly. If you don't use authentication (which is not recommended), leave this blank. Default: password
 - ```AdvancedPassword```: This is the password that protects the buttons in the advanced tab of the dashboard. Do not leave this blank, otherwise none of the buttons will work. Default: password
 - ```NodeCGDashboardIP```: This is the link to your NodeCG dashboard. This must be a full URL, if running on your local computer the URL is usually ```http://localhoast:9090```. Leave this blank if you don't have NodeCG, you won't be able to use the NodeCG integrations. Default: http://localhost:9090
@@ -90,6 +92,9 @@ In the config folder, open ```RestreamerDashConfig.json``` with a text editor. N
 
 ```bash
 {
+        "UseRTMP":false,
+	"RTMPServerURL":"rtmp://rtmp.test.com/live",
+
 	"WebsocketPassword":"password",
 	"AdvancedPassword":"password",
 	"NodeCGDashboardIP":"http://localhost:9090",
