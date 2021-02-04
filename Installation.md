@@ -8,6 +8,8 @@
 - [More Configurations](#More-Configurations)
 
 ## Prerequisites
+The installation guide assumes you're installing on a Windows machine. Linux installation is similar, but is not documented in this guide.
+
 Administrator privileges will be needed to install. Some of these programs use the command line, you should be comfortable using Command Prompt or similar.
 - [Git For Windows](https://git-scm.com/downloads)
 - [Node.JS](https://nodejs.org/en/)
