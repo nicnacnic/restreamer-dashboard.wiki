@@ -1,4 +1,6 @@
 ## Contents
+- [Features](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#features)
+- [Dashboard Tabs](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#dashboard-tabs)
 
 ## Features
 The dashboard provides a number of features to make life easier for the organizers/restreamers.
@@ -31,7 +33,8 @@ The dashboard allows certain critical options to be protected behind a password.
 - Start/Stop Recording
 - Toggle Auto Record
 - Reset Stats
-- Reload Config
+- Open NodeCG Dashboard
+- Reauthenticate Websocket
 
 To set the password, change the ```AdvancedPassword``` setting in the config to your desired password. It is not recommended to set this as the same password that protects the dashboard. The default is password.
 ```text
@@ -58,8 +61,12 @@ Scenes can be selected by pressing the appropriate button in the Scenes panel, a
 Timer and run control is also available with NodeCG integration, making it easy for restreamers to set up the next run. Twitch control is also available in case the restreamer needs to change the stream name or Twitch game.
 
 ### Audio
+All of your stream audio is managed through this tab. Control volume levels for individual sources, including your custom sources, through this tab.
 
+Due to OBS-Websocket limitations, you're not able to get a live feed of the audio meter.
 
 ### Monitoring
+Check your stream stats here! This tab mirrors the stats menu in OBS, while also including a handy bitrate graph, preview and program scenes, and a live Twitch feed (if configured) for your restreamers to chill during runs and downtime!
 
 ### Advanced
+While restreamers won't be able to use this tab, it's packed with a variety of options for your other organizers to control the stream! From here, they'll have several password-protected options such as start/stop streaming and recording, toggle Auto Record, reset the stats on the Monitoring page, open the NodeCG dashboard, and more! It also displays the status of the websocket connection for easy troubleshooting.
