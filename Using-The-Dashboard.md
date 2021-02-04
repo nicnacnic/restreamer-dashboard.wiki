@@ -1,6 +1,15 @@
 ## Contents
 - [Features](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#features)
+   - [Preview/Program Live Feed](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#previewprogram-live-feed)
+   - [Auto-Record](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#auto-record)
+   - [Password-Protected Options](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#password-protected-options)
+   - [User Guide](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#user-guide)
 - [Dashboard Tabs](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#dashboard-tabs)
+   - [Home](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#home)
+   - [Scenes](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#scenes)
+   - [Audio](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#scenes)
+   - [Monitoring](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#monitoring)
+   - [Advanced](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#monitoring)
 
 ## Features
 The dashboard provides a number of features to make life easier for the organizers/restreamers.
