@@ -31,6 +31,7 @@ adminAuth: {
         }]
     },
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/security/admin-pass.PNG)
 To add another user, just add another entry in the ```users: [{``` array with a username, password, and permissions.
 ```bash
     adminAuth: {
@@ -55,6 +56,7 @@ To change the dashboard password, look for ```httpNodeAuth: {``` in your configu
 ```bash
 httpNodeAuth: {user:"user",pass:"$2a$08$zZWtXTja0fB1pzD4sHCMyOCMYz2Z6dNbM6tl8sJogENOMcxWV9DN."},
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/security/dashboard-pass.PNG)
 
 ### Generating Passwords
 Using the command line, you're able to generate custom passwords to use in your configuration file. To do this, open up Command Prompt as administrator and type the command below.
@@ -62,6 +64,8 @@ Using the command line, you're able to generate custom passwords to use in your 
 node-red admin hash-pw
 ```
 Enter your password, then it will give you a hash that you can put in your ```settings.js``` file.
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/security/node-red-gen-pass.PNG)
 
 ## Using Your Domain
 With Node-Red, you're able to assign the dashboard to a custom domain that you own. To do this, you'll need to set up Dynamic DNS to link your public IP address to a URL. Setting up DDNS is outside the scope of this document, but should be pretty easy depending on your domain registrar.
@@ -79,6 +83,7 @@ Once you have your certificates in the ```.pem``` format, just drop them in the 
 ```bash
 uiPort: process.env.PORT || 443,
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/security/ssl-port.PNG)
  Next, search for ```https: {``` in the file. You'll want to uncomment the following lines, and add the path to your certificate and key. For example, if your certificate is named ```cert```, your key is named ```key```, and both are in the ```.node-red``` folder, your config should look like this.
 ```bash
 https: {
@@ -86,6 +91,7 @@ https: {
 		cert: require("fs").readFileSync('cert.pem')
     },
 ```
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/security/ssl-key-cert.PNG)
 Finally, you'll need to enable the HTTPS module. Search for ```requireHttps: true,```, uncomment the lines, and change the value to ```true``` if it isn't already. Save the file, then close it.
 
 And one more thing: be sure to change the dashboard config (```RestreamDash\RestreamerDashboardConfig.json```) to include your new domain/subdomain/public IP to make sure the Twitch player works correctly!
