@@ -37,8 +37,8 @@ This is where the magic happens! Here, you'll be able to control what appears on
 - ```Cut```: Press to cut between the preview and program windows.
 - ```Emergency Transition```: Start and Emergency Transition. View the [Emergency Transition](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#emergency-transition) section for more information.
 - ```Auto Record```: Displays the status of Auto Record. View the [Auto Record](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#auto-record) section for more information.
-- ```Layouts```: A collection of available layouts. Press any button to change the layout in the preview window.
-- ```Custom Layouts```: A collection of custom layouts, defined by your marathon organizers. Works the same as the normal layouts.
+- ```Scenes```: A collection of available layouts. Press any button to change the layout in the preview window.
+- ```Custom Scenes```: A collection of custom layouts, defined by your marathon organizers. Works the same as the normal layouts.
 - ```Twitch Name/RTMP Stream Key```: Enter the runner's Twitch name or RTMP stream key here, and select the quality (Twitch only). Hidden are the apply and reload buttons.
 - ```Twitch Control```: This controls what shows up on Twitch for the current stream name and game.
 - ```Timer Control```: This controls the timer on the layout. View the [Timer Control](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#auto-record) section for more information.
