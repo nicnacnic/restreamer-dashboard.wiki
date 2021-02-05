@@ -85,7 +85,7 @@ The dashboard includes a config file to avoid the need to enter the editor to ch
 
 In the config folder, open ```RestreamerDashConfig.json``` with a text editor. Note that this is a JSON file, so the syntax must be correct to load the file into the dashboard. You can use a web app such as [JSONLint](https://jsonlint.com/) to check that the file is valid. There are a couple settings that interest us here.
 
-Note that you cannot change the browser/RTMP feed source names. They must be P1 Browser/P1 RTMP Feed etc..
+Note that you cannot change the browser/RTMP feed source names. They must be P1 Browser, P2 Browser, etc...
 
 - ```UseRTMP```: This dictates whether the dashboard uses Twitch or RTMP for the runner stream input. Default: false
 - ```RTMPServerURL```: This is the RTMP server URL, if using RTMP. Leave blank if you're not using RTMP. Default: rtmp://rtmp.test.com/live
