@@ -25,6 +25,17 @@ Welcome to the Restreamer-Dashboard wiki!
 - [Edition Custom Scenes/Sources](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration#editing-custom-scenessources)
 
 ## [Using The Dashboard](Using-The-Dashboard)
+- [Features](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#features)
+   - [Preview/Program Live Feed](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#previewprogram-live-feed)
+   - [Auto-Record](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#auto-record)
+   - [Password-Protected Options](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#password-protected-options)
+   - [User Guide](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#user-guide)
+- [Dashboard Tabs](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#dashboard-tabs)
+   - [Home](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#home)
+   - [Scenes](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#scenes)
+   - [Audio](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#scenes)
+   - [Monitoring](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#monitoring)
+   - [Advanced](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#monitoring)
 
 ## [Security](Security)
 - [Introduction To Security](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Security#introduction-to-security)
