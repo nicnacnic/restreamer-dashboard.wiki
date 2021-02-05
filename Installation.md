@@ -21,7 +21,7 @@ Open Command Prompt as administrator, and type the following command.
 ```bash
 npm install -g --unsafe-perm node-red
 ```
-Hit Enter, this should start installing Node-Red on your computer. Give it a couple minutes to finish installing all the files. When done, you should have a ```.node-red``` folder in your user folder, located at ```C:\Users\<username>```.
+Hit Enter, this should start installing Node-Red on your computer. Give it a couple minutes to finish installing all the files. When done, start node-red by typing ```node-red``` in the console, you should now have a ```.node-red``` folder in your user folder, located at ```C:\Users\<username>```. In the console you can press ```Ctrl + C``` then ```Y``` to quit the program.
 
 You can customize the location of the ```.node-red``` folder if you'd like, but that is outside the scope of this document. For more information visit [https://nodered.org/docs/](https://nodered.org/docs/).
 
