@@ -35,7 +35,7 @@ This is where the magic happens! Here, you'll be able to control what appears on
 - ```Recording Status```: Displays the status of the recording. Red means that OBS is recording, white means that OBS is not recording.
 - ```Transition```: Press to transition between the preview and program windows.
 - ```Cut```: Press to cut between the preview and program windows.
-- ```Emergency Transition```: Start and Emergency Transition. View the [Emergency Transition](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#emergency-transition) section for more information.
+- ```Emergency Transition```: Start an Emergency Transition. View the [Emergency Transition](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#emergency-transition) section for more information.
 - ```Auto Record```: Displays the status of Auto Record. View the [Auto Record](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#auto-record) section for more information.
 - ```Scenes```: A collection of available layouts. Press any button to change the layout in the preview window.
 - ```Custom Scenes```: A collection of custom layouts, defined by your marathon organizers. Works the same as the normal layouts.
