@@ -54,7 +54,7 @@ cryptojs:require('crypto-js')
 Make sure to save the file, and your Node-Red should be all set up!
 
 ## Configuring The Dashboard
-[Download the latest release](https://github.com/nicnacnic/Restreamer-Dashboard/releases), and open the files with an archiver such as 7-Zip. You want to extract the contents of the Node-Red folder in the download to ```C:\Users\<username>\.node-red```.
+[Download the latest release](https://github.com/nicnacnic/Restreamer-Dashboard/releases), and open the files with an archiver such as 7-Zip. You want to extract the contents of the ```Dashboard``` folder in the release to your Node-Red folder, located at ```C:\Users\<username>\.node-red```.
 
 The dashboard is now installed, but some further configuration is required to get everything to look good. Once again, open up Command Prompt and type the following command to start Node-Red.
 ```bash
