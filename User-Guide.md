@@ -1,4 +1,23 @@
 ## Contents
+- [Dashboard Overview](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#dashboard-overview)
+   - [Scenes](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#scenes)
+   - [Audio](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#audio)
+   - [Monitoring](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#monitoring)
+- [Features](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#features)
+   - [Emergency Transition](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#emergency-transition)
+   - [Auto Record](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#auto-record)
+   - [Timer Control](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#timer-control)
+   - [Run Control](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#run-control)
+- [Dashboard Tutorial](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#dashboard-tutorial)
+   - [Ending A Run](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#ending-a-run)
+   - [Setting Up A Run](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#setting-up-a-run)
+   - [During A Run](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#during-a-run)
+- [Troubleshooting](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#troubleshooting)
+   - [The Twitch/RTMP feed is blank!](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#the-twitchrtmp-feed-is-blank)
+   - [The preview and program windows aren’t loading!](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#the-preview-and-program-windows-arent-loading)
+   - [The runner’s stream went blank!](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#the-runners-stream-went-blank)
+   - [The runner’s stream quality is bad!](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#the-runners-stream-quality-is-bad)
+   - [I have an issue that isn't listed here!](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#i-have-an-issue-that-isnt-listed-here)
 
 ## Dashboard Overview
 Congratulations on being selected as a restreamer! Your job consists of managing the ins and outs of the stream, maintaining the best quality possible and fixing issues if they arise. Your duties include choosing the appropriate layout for the game/runner, resetting the timer, changing the active game, setting the audio levels, and monitoring the stream. If you come across any bugs or issues with the dashboard itself (not the stream!), please let your marathon organizers know, and if they can't solve the problem, open an issue in the [issue tracker](https://github.com/nicnacnic/Restreamer-Dashboard/issues).
