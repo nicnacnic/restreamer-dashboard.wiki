@@ -27,7 +27,6 @@ Please note that this is only a general overview of the dashboard, your marathon
 ### Scenes
 This is where the magic happens! Here, you'll be able to control what appears on the stream, such as the layout, active run, timer, and more!
 
-![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/scenes-overview.png)
 - ```OBS Preview```: A preview of the OBS preview window. This is NOT LIVE, therefore you can adjust the scene without the viewer noticing.
 - ```OBS Program```: A preview of the OBS program window. This is what the viewer is currently seeing.
 - ```Stream Status```: Displays the status of the stream. Green means the steam is live, white means the stream is offline.
