@@ -60,7 +60,7 @@ The dashboard is now installed, but some further configuration is required to ge
 ```bash
 node-red
 ```
-Now, you should be able to navigate to ```http://localhost:1880``` to access the editor. Go to the menu in the top-right, click on Import, then on Library, and load ```RestreamDashFlow.json``` file. After a couple seconds, a bunch of nodes should appear, signaling that everything is working correctly.
+Now, you should be able to navigate to ```http://localhost:1880``` to access the editor. Go to the menu in the top-right, click on Import, then on Library, and load ```RestreamDashFlow.json``` file. After a couple seconds, a bunch of nodes should appear, signaling that everything is working correctly. If nothing appears but the import was successful, switch to a different flow using the tabs at the top of the UI.
 
 Due to a limitation with Node-Red, you're going to have to set the websocket URL manually to get everything to work. To do this, find the Websocket Setup box in the top-left of the flow. Triple click on the ```Websocket Out``` node to open it's properties, and in that properties window, click the pen icon. In the URL field, enter your websocket URL, usually ```localhost``` if you're running locally or a public IP address if connecting to another computer. If running OBS on another computer, make sure port 4444 is open in your router to allow the connection!
 
