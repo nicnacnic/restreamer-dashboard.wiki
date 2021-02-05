@@ -12,7 +12,7 @@
    - [Advanced](https://github.com/nicnacnic/restreamer-dashboard/wiki/Using-The-Dashboard#monitoring)
 
 ## Features
-The dashboard provides a number of features to make life easier for the organizers/restreamers.
+The dashboard provides a number of features to make life easier for the organizers/restreamers. Please note that your OBS **must** be in Studio Mode, otherwise the scene-switching may not work as intended.
 
 ### Preview/Program Live Feed
 Powered by [OBS.Ninja](https://obs.ninja), this allows the restreamer to see a live feed of the preview/program scenes. If there is an issue, the restreamer can always try to fix it themselves using the dashboard, or if the problem is severe, ask one of the organizers to manually fix it in OBS.
