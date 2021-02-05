@@ -78,7 +78,7 @@ Once your done with that, you can just click Update then Done in the top-right t
 
 And there we go, the dashboard is properly configured! If you have Use Authentication disabled in OBS-Websocket, you should be able to click on Deploy on the top-right, and navigate to ```http://localhost:1880/ui``` to see the dashboard! You might be able to click on a few things and see changes in OBS, but there are going to be things that aren't working. We'll set those up next!
 
-Before you proceed, it is _highly recommended_ that you save your changes to avoid reconfiguring the dashboard in the future. To do this, go back to the editor, open the menu in the top-right, click on Export, click on Library, and then click on Export to Library. To load the flow in the future, just import it like the steps above.
+Before you proceed, it is _highly recommended_ that you save your changes to avoid reconfiguring the dashboard in the future. To do this, go back to the editor, open the menu in the top-right, click on Export, click on Library, click on ```RestreamDashFlow.json``` to overwrite the previous save, and then click on Export to Library. To load the flow in the future, just import it like the steps above.
 
 ## Editing The Config File
 The dashboard includes a config file to avoid the need to enter the editor to change things. This config is located in ```C:\Users\<username>\.node-red\RestreamDash```. There are a bunch of things that you can change regarding settings, scenes, and sources, but we're going to focus on the most important settings here. A full explanation of each setting can be found on the [Configuration](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Configuration) page.
