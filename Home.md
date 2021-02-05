@@ -1,6 +1,7 @@
 Welcome to the Restreamer-Dashboard wiki!
 
 ## Known Bugs
+- There is a problem with the way the UI is laid out, this is because of a Node-Red bug. It's being fixed.
 - Some of the panels overlap at certain web browser zoom levels. To fix, just zoom the page in/out.
 
 ## Planned Features
