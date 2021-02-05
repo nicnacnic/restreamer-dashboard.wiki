@@ -99,7 +99,7 @@ You do not have access to change any run information. If you need to change run 
 This simple tutorial covers the basics on ending runs, setting up runs, and what to do during runs. As a reminder, your marathon might have different procedures than what's listed here. Please check with your organizers, most likely they have a document complimenting this guide on their specific procedures.
 
 ### Ending A Run
-When logging into the dashboard for the first time, using the username and password provided by your organizers, you'll land on the Home page. You'll want to be on the Scenes page, so click on the hamburger menu on the top right, and click on Scenes (it's the icon with an image!). When you get there, this is typically what you'll see, the timer running, the game already selected, and the run playing out in the program window.
+When logging into the dashboard for the first time, using the username and password provided by your organizers, you'll land on the Home page. You'll want to be on the Scenes page, so click on the menu on the top right, and click on Scenes (it's the icon with an image!). When you get there, this is typically what you'll see, the timer running, the game already selected, and the run playing out in the program window.
 
 ![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial1.png)
 
@@ -109,8 +109,60 @@ The first thing you’re going to be asked to do is to end the current run. You 
 
 If the Intermission scene isn't already showing in the preview window, select it in the scenes panel. Once the runners and host are done talking, hit the Transition button located between the Preview and Program windows. This should move the Intermission scene to the Program panel, with a short transition in between. If Auto Record is on, the recording should stop at this point.
 
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial3.png)
+
+Once the transition has finished, and the preview and program windows have swapped, you can unmute your mic, and tell the host and runners that they are off the air. At this point, it is now safe for the runner to end their stream, and for the hosts/commentators to disconnect from the Discord call.
+
 ### Setting Up A Run
+Once you have transitioned to the Intermission scene, you can start preparing for the next run. First, reset the timer, by pressing the ```Reset``` button in the timer panel, then play the next run by pressing the ```Play Next Run``` button in the run control panel. This should set the timer to zero, and change the next run in both the preview and program windows.
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial4.png)
+
+Next, enter the runner’s Twitch name or RTMP stream key in the input panel. If there is only one runner, leave the other three text boxes blank. If there are multiple runners, such as in a race, enter all the runner’s names/stream keys in the text boxes. You'll normally want to leave the quality on ```Source``` or ```720p```, depending on the type of run. When you’re done, press the button with the checkmark, and the runner’s stream should show up in the preview window.
+
+If Twitch says ```The broadcaster has indicated that this channel is intended for mature audiences```, you’ll need to ask the runner to disable the Mature Content setting in their Twitch Dashboard. It can be found in Dashboard > Preferences > Channel. If there is a Twitch Ad, let it play before continuing.
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial5.png)
+
+Finally, select the appropriate layout in the scenes panel, as given to you by the setup person. Make sure the crops in the preview window are correct, the setup person should have already checked this. If an organizer asks you to use a custom layout, select the appropriate layout in the custom scenes panel.
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial6.png)
+
+Before you transition over to the run, make sure everything looks right in the preview panel. If there are any issues, now is the time to fix them! If you run into a problem that you can't solve on your own, contact the organizers of your marathon.
+
+Now, you can just wait for the host, runners and commentators to get ready. When everyone is ready, give a 3, 2, 1 countdown, then press the Transition button. This should move the scene to the Program panel, with a short transition in between. Make sure to mute yourself on Discord, so you're not heard on the stream!
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial7.png)
+
+Be prepared to start the timer when the runner or host gives a countdown. You can do that by pressing the ```Play``` button under the timer.
+
+![](https://github.com/nicnacnic/restreamer-dashboard/blob/main/images/user-guide/tutorial8.png)
+
+Switch to the Monitoring tab using the menu in the top-right, then sit back, relax, and enjoy the run! Be prepared to stop the run if anything goes wrong though. There are troubleshooting steps below.
 
 ### During A Run
+During a run, you shouldn't have to do much, but be on alert just in case something goes wrong. Pay attention to the OBS stats at the bottom, if there's an excessive amount of dropped frames or the stream goes offline, it's probably a good idea to let the organizers know so they can sort it out.
+
+If someone's audio is too loud or too quiet, for example if the hosts are inaudible, switch to the Audio tab and adjust the audio levels accordingly. During races you can also switch the game audio source here.
+
+Remember, if there's a problem that requires you to go back to intermission, it is *highly recommended* that you use the [Emergency Transition](https://github.com/nicnacnic/restreamer-dashboard/wiki/User-Guide#emergency-transition) button instead of switching the scene manually.
 
 ## Troubleshooting
+
+### The Twitch/RTMP feed is blank!
+Please make sure you entered the channel name/stream key correctly. 
+
+### The preview and program windows aren’t loading!
+Give the windows a couple seconds to load, you might have to press play in both of them to see the live OBS feed. If it’s still not working, reload the page, otherwise contact your marathon organizers if it still refuses to work.
+
+### The runner’s stream went blank!
+First thing’s first, transition back to the intermission scene. Make sure to pause the timer as well! Then, unmute yourself in Discord and stop the run. Most likely it’s not the runner’s fault on this one, it’s probably a network error. To reload everybody's streams, just press the ```Refresh``` button in the input panel.
+If the stream comes back up, great! Make sure the runner and host are ready, then transition back to the correct scene. Resume the timer after the countdown.
+
+### The runner’s stream quality is bad!
+If using Twitch, the issue is most likely not the runner’s stream, but a Twitch auto-quality problem. Because of a Twitch limitation, if the quality settings on the dashboard are above the stream's max quality, it will default to 360p. For example, if you selected 720p60, but the stream is only in 720p, Twitch will set the quality to 360p. Just lower the quality in the dashboard, or set it to ```Source```.
+
+If using RTMP, the issue is probably on the runner's side. Try refreshing the stream, otherwise contact your organizers.
+
+### I have an issue that isn't listed here!
+If you're issue isn't listed here, please let your marathon organizers know.
