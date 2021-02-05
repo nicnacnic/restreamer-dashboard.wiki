@@ -83,11 +83,11 @@ Additionally, if Auto Record is on, and the [Emergency Transition](https://githu
 ### Timer Control
 This panel controls the run timer seen on-stream. It is your duty to start and stop the timer during a run. If you start and stop the timer with the same delay, the timer will be accurate.
 
-The buttons, from left to right, are as follows: Play/Pause, Reset, Stop/Finish, Forefit, and Undo.
+The buttons, from left to right, are as follows: Play/Pause, Reset, Stop/Finish, Forfeit, and Undo.
 - ```Play/Pause```: Use this button to start the timer, and pause it in case of a problem.
 - ```Reset```: After a run has finished, press this button to reset the timer.
 - ```Stop/Finish```: When a run is complete, press this button to stop the timer.
-- ```Forefit```: This is the same as the ```Stop/Finish``` button, but normally you won't use it.
+- ```Forfeit```: This is the same as the ```Stop/Finish``` button, but normally you won't use it.
 - ```Undo```: If you stopped the timer at the wrong time, press this button to continue the timer. The amount of time that you lost while stopped will be added back.
 
 For races, you'll only have the Play/Pause and Reset buttons on the main timer, the remaining three buttons will be next to each player to individually control their time. The main timer will stop once all players' timers are stopped/finished.
