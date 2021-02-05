@@ -132,10 +132,10 @@ The last couple scenes, named Custom 1, Custom 2, etc... are near the bottom of 
 And finally, the very bottom of the document contains the audio sources. Same thing applies here, if you're using the included scene collection, there is no need to change this, but if your sources have different names in OBS and you don't want to change them, this is where you would do it. Note that the button labels on the dashboard _will not change_. You can also specify three custom audio sources like the scenes above.
 ```bash
 	"Audio" :{
-		"P1Browser":"P1 Browser",
-		"P2Browser":"P2 Browser",
-		"P3Browser":"P3 Browser",
-		"P4Browser":"P4 Browser",
+		"P1Audio":"P1 Browser",
+		"P2Audio":"P2 Browser",
+		"P3Audio":"P3 Browser",
+		"P4Audio":"P4 Browser",
 		"Discord":"Discord",
 		"Music":"Music",
                 ...
