@@ -6,6 +6,7 @@ Welcome to the Restreamer-Dashboard wiki!
 
 ## Planned Features
 - Ability to crop each browser source.
+- More control over cam/no cam (instead of leaving it to the runner)
 
 # Table Of Contents
 
