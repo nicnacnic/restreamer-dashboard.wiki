@@ -1,13 +1,14 @@
 Welcome to the Restreamer-Dashboard wiki!
 
 ## Known Bugs
-- ~~There is a problem with the way the UI is laid out, this is because of a Node-Red bug. It's being fixed.~~ (Fixed in 1.01)
-- Some of the panels overlap at certain web browser zoom levels. To fix, just zoom the page in/out.
+- Some of the panels may overlap at certain web browser zoom levels. To fix, just zoom the page in/out.
 - The cut transition does not work correctly.
 
 ## Planned Features
 - Ability to crop each browser source.
-- More control over cam/no cam (instead of leaving it to the runner)
+- More control over cam/no cam (instead of leaving it to the runner).
+- Twitter integration! Post tweets directly from the dashboard.
+- Autofill Twitch Name/RTMP Stream Key from a set list, with an override.
 
 # Table Of Contents
 
