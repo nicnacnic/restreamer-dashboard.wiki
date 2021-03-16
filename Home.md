@@ -7,7 +7,7 @@ Welcome to the Restreamer-Dashboard wiki!
 ## Planned Features
 - Ability to crop each browser source.
 - More control over cam/no cam (instead of leaving it to the runner).
-- Twitter integration! Post tweets directly from the dashboard.
+- Twitter integration! Post tweets directly from the dashboard. (Need help with this one, if anyone wants to help please reach out!)
 - Autofill Twitch Name/RTMP Stream Key from a set list, with an override.
 
 # Table Of Contents
