@@ -17,7 +17,7 @@ The dashboard provides a number of features to make life easier for the organize
 ### Preview/Program Live Feed
 Powered by [OBS.Ninja](https://obs.ninja), this allows the restreamer to see a live feed of the preview/program scenes. If there is an issue, the restreamer can always try to fix it themselves using the dashboard, or if the problem is severe, ask one of the organizers to manually fix it in OBS.
 
-To use this feature, you must make a windowed projector of both the preview and program scenes in OBS. Then, open [OBS.Ninja](https://obs.ninja), click on Remote Screenshare Into OBS, and select either the preview or program windowed projector to share. Repeat with the other windowed projector. Finally, go into the config, and copy/paste the corresponding [OBS.Ninja](https://obs.ninja) URL's into the config, then reload the dashboard within the editor.
+To use this feature, you must make a windowed projector of both the preview and program scenes in OBS. Then, open [OBS.Ninja](https://obs.ninja), click on Remote Screenshare Into OBS, and select either the preview or program windowed projector to share. Repeat with the other windowed projector. Finally, go into the advanced tab on the dashboard, copy/paste the [OBS.Ninja](https://obs.ninja) URL's into the corresponding fields, enter your advanced password and press the `Set OBS.Ninja URL` button. The preview/program windows should now appear in the dashboard!
 
 Don't put the windowed projectors behind the main OBS window, and don't put them off the screen, or else they will be black. You can have other applications covering the windowed projectors (such as your web browser, Discord, etc...), but again don't cover them with OBS or put them off the screen.
 
