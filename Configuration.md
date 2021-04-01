@@ -16,7 +16,6 @@ Note that you cannot change the browser/RTMP feed source names. They must be P1 
 - ```NodeCGDashboardIP```: This is the link to your NodeCG dashboard. This must be a full URL, if running on your local computer the URL is usually ```http://localhoast:9090```. Leave this blank if you don't have NodeCG, you won't be able to use the NodeCG integrations. Default: http://localhost:9090
 - ```MonitoringTwitchChannel```: This is the Twitch channel that is used in the Monitoring tab. You must have a SSL certificate for your dashboard to get the player to work, see the [Security](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Security) page for more information. Default: nicnacnic
 - ```DashboardURLParent```: This is the URL of your dashboard for the Twitch player. If using HTTPS, put your domain/subdomain/public IP here. You'll need to omit the ```https://``` and ```/ui``` in your URL. Default: twitch.tv
-- ```OBSPreview```/```OBSProgram```: These are the URL's to your [OBS.Ninja](obs.ninja) broadcast. They should both be different, see the [Using The Dashboard](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Using-The-Dashboard) page for more information. Default: https://obs.ninja
 - ```AutoRecord```: Records whenever the scene is not in intermission. Useful when uploading runs to YouTube, no more plopping a 12 hour recording into Premiere Pro! More information can be found on the [Using The Dashboard](https://github.com/nicnacnic/Restreamer-Dashboard/wiki/Using-The-Dashboard) page. Default: true
 - ```Transition```: This is your transition name in OBS. When the Transition button is pressed in the Scenes page, this is the transition that will be used. Default: Stinger
 
@@ -29,8 +28,6 @@ Note that you cannot change the browser/RTMP feed source names. They must be P1 
 	"AdvancedPassword":"password",
 	"NodeCGDashboardIP":"http://localhost:9090",
 	"MonitoringTwitchChannel":"nicnacnic",
-	"OBSPreview":"https://obs.ninja",
-	"OBSProgram":"https://obs.ninja",
         "AutoRecord":true,
 	"Transition":"Stinger",
 	"Cut":"Cut",
